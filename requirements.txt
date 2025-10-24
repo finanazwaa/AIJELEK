@@ -1,0 +1,9 @@
+streamlit
+pandas==2.1.4
+numpy
+folium==0.15.1
+streamlit-folium==0.15.0
+requests
+openai
+scikit-learn
+python-dotenv
